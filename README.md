@@ -208,4 +208,4 @@ This repository serves as the official landing page for ABBYY FineReader PDF. Th
 **Get the most recent version of ABBYY FineReader PDF today!**
 
 ---
-**Last updated:** 2026-12-06 22:36:38 UTC
+**Last updated:** 2026-12-07 03:58:06 UTC
